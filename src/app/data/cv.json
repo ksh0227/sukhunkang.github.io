@@ -1,6 +1,6 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "0c586c2b95a4",
+  "version": "e683a17d98e9",
   "lastUpdated": "December 2026",
   "sections": [
     {
@@ -141,14 +141,14 @@
           "type": "paper",
           "title": "When Do Firms Provide Early Access to Investigational Drugs? Evidence from Expanded Access in the Oncology Drug Market 1990–2020",
           "authors": "with Sungyong Chang",
-          "status": "2nd Round Revise & Resubmit",
+          "status": "2nd Round Revise & Resubmit, Under Review",
           "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4885005",
           "notes": []
         },
         {
           "type": "paper",
           "title": "Revealed Relatedness: How New Mapping Criteria Reshape Organizational Search",
-          "status": "2nd Round Revise & Resubmit",
+          "status": "2nd Round Revise & Resubmit, Under Review",
           "notes": [
             "2023 AOM Annual Meeting Best Paper Proceedings",
             "2024 Runner-up for ISA Giarratani Rising Star Award"
