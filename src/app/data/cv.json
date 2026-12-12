@@ -1,7 +1,7 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "a44b5c7317fb",
-  "lastUpdated": "November 2026",
+  "version": "ef7b52866b02",
+  "lastUpdated": "December 2026",
   "sections": [
     {
       "title": "Academic Appointment",
@@ -391,6 +391,7 @@
           "type": "talks",
           "year": "2026–27",
           "venues": [
+            "University of California, Santa Barbara, Technology and Organizations Research Seminar (TORS) (scheduled)",
             "SMS Berlin",
             "People and Organizations Conference",
             "SEI Consortium",
