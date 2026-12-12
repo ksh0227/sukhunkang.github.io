@@ -1,6 +1,6 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "ef7b52866b02",
+  "version": "0c586c2b95a4",
   "lastUpdated": "December 2026",
   "sections": [
     {
@@ -182,6 +182,7 @@
           "type": "paper",
           "title": "Selective Catch-Up in Innovation: Evidence from the Chinese Biopharmaceutical Industry",
           "authors": "with Sandra Barbosu",
+          "status": "Under Review",
           "notes": []
         },
         {
