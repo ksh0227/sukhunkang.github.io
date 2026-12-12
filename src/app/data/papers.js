@@ -86,7 +86,7 @@ export const workingPapers = [
   {
     id: "wp-2",
     title:
-      "When Do Firms Provide Early Access Prior to Commercialization? Evidence from Expanded Access Programs in the Oncology Drug Market",
+      "When Do Firms Provide Early Access to Investigational Drugs? Evidence from Expanded Access in the Oncology Drug Market 1990–2020",
     authors: ["Sukhun Kang", "Sungyong Chang"],
     hook: "We examine firm-level determinants of providing expanded access in the oncology market.",
     excerpt:
