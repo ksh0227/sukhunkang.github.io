@@ -1,6 +1,6 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "37a55046c0a4",
+  "version": "e3ad0c32f6a7",
   "lastUpdated": "December 2026",
   "sections": [
     {
@@ -392,6 +392,7 @@
           "type": "talks",
           "year": "2026–27",
           "venues": [
+            "Harvard Medical School, Program On Regulation, Therapeutics, And Law (PORTAL) Guest Lecture Series (scheduled)",
             "University of California, Santa Barbara, Technology and Organizations Research Seminar (TORS) (scheduled)",
             "SMS Berlin",
             "People and Organizations Conference",
