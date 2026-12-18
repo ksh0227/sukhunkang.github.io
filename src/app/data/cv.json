@@ -1,6 +1,6 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "e683a17d98e9",
+  "version": "37a55046c0a4",
   "lastUpdated": "December 2026",
   "sections": [
     {
@@ -158,7 +158,7 @@
           "type": "paper",
           "title": "Bridges or Barriers? How Venture Capital Portfolio Ties Shape Startups’ Market Entry",
           "authors": "with Sarath Balachandran and Sungyong Chang",
-          "status": "1st Round Revise & Resubmit",
+          "status": "1st Round Revise & Resubmit, Under Review",
           "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4993926",
           "notes": [
             "2025 AOM Annual Meeting Best Paper Proceedings",
