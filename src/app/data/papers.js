@@ -147,6 +147,14 @@ export const workingPapers = [
     links: [],
   },
   {
+    id: "wp-10",
+    title: "The Role of Bridge Human Capital in Diversification",
+    authors: ["Sukhun Kang", "Sea-Jin Chang"],
+    hook: "We ask whether firms can use their resources to pursue newly emerging opportunities and whether firms without such resources can catch up by acquiring them.",
+    abstract: "",
+    links: [],
+  },
+  {
     id: "wp-7",
     title:
       "Do Biomedical Researchers Study Topics Related to Their Own Ethnicities? Evidence from NIH",
