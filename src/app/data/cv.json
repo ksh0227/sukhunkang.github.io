@@ -1,6 +1,6 @@
 {
   "_generated": "by scripts/build-cv-data.mjs from ../CV/cv.qmd; edit cv.qmd, not this file",
-  "version": "e3ad0c32f6a7",
+  "version": "0ee0f3dcf028",
   "lastUpdated": "December 2026",
   "sections": [
     {
@@ -183,6 +183,12 @@
           "title": "Selective Catch-Up in Innovation: Evidence from the Chinese Biopharmaceutical Industry",
           "authors": "with Sandra Barbosu",
           "status": "Under Review",
+          "notes": []
+        },
+        {
+          "type": "paper",
+          "title": "The Role of Bridge Human Capital in Diversification",
+          "authors": "with Sea-Jin Chang",
           "notes": []
         },
         {
